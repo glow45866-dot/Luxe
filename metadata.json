@@ -1,0 +1,8 @@
+
+{
+  "name": "LuxeCuts & Spa - AI-Powered Salon Booking",
+  "description": "A premium salon booking experience featuring an AI style consultant, real-time availability, and service discovery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
